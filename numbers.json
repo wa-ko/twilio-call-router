@@ -1,0 +1,19 @@
+{
+  "+15550001000": {
+    "name": "Example Line",
+    "language": "en-US",
+    "forwardTo": "+15550002000",
+    "whitelist": ["+15550003000", "+15550003001"],
+    "blockedPrefixes": ["+1800", "+1888"],
+    "declineMessage": "Thank you for calling. We do not accept unsolicited sales calls. If you have other business, please call back with your number visible.",
+    "ivr": {
+      "greeting": "Thank you for calling. For orders, press 1. For support, press 2. For anything else, press 3.",
+      "noInput": "Sorry, no input was received. Please call back.",
+      "menu": {
+        "1": { "say": "Connecting you to the order desk.", "dial": "+15550002000" },
+        "2": { "say": "Connecting you to support.", "dial": "+15550002001" },
+        "3": { "say": "Sorry, no one is available right now. Please call back later.", "hangup": true }
+      }
+    }
+  }
+}
